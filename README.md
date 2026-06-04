@@ -11,7 +11,7 @@ Lightweight: Built to be efficient without bloating your game.
 📥 Installation
 Ensure you have the required mod loader (e.g., Fabric or Forge) installed.
 
-Download the latest .jar file from the Releases page.
+Download the latest .jar file from the [https://github.com/why123speefd-star/FeatLuner/releases].
 
 Place the downloaded file into your .minecraft/mods folder.
 
