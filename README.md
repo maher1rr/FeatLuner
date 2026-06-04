@@ -1,9 +1,26 @@
-# FeatLuner
+FeatLuner
+FeatLuner is a Minecraft performance-focused mod designed to increase FPS and reduce lag for a smoother gaming experience.
 
-## Setup
+🚀 Features
+Performance Optimization: Significantly boosts FPS by optimizing game rendering.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+Lag Reduction: Minimizes stuttering and lag spikes for a better gameplay experience.
 
-## License
+Lightweight: Built to be efficient without bloating your game.
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+📥 Installation
+Ensure you have the required mod loader (e.g., Fabric or Forge) installed.
+
+Download the latest .jar file from the Releases page.
+
+Place the downloaded file into your .minecraft/mods folder.
+
+Launch the game and enjoy!
+
+🐞 Support & Feedback
+Found a bug or have a suggestion? We’d love to hear from you!
+
+Join our Discord: [https://discord.gg/hZqqwF3mUN]
+
+📝 License
+This project is open-source. Feel free to contribute or report issues.
