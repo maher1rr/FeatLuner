@@ -3,21 +3,35 @@ package net.featluner;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Options;
 
-public class FeatLunerPerformance {
-    public static void applyZeroLagSettings() {
-        Minecraft client = Minecraft.getInstance();
-        if (client == null) return;
-        
-        Options options = client.options;
+/**
+ * Applies only explicitly enabled options.
+ * This foundation does not promise a fixed FPS gain on every system.
+ */
+public final class FeatLunerPerformance {
+    private FeatLunerPerformance() {}
 
-        try {
-            options.bobView().set(false);
-            options.ambientOcclusion().set(false);
-            options.biomeBlendRadius().set(0);
-        } catch (Throwable e) {
-            // Safe fallback if target methods differ in this layout
+    public static void applyConfiguredSettings() {
+        Minecraft client = Minecraft.getInstance();
+        if (client == null) {
+            System.err.println("[FeatLuner] Minecraft client unavailable; settings were not applied.");
+            return;
         }
 
-        System.out.println("[FeatLuner] Zero-Lag performance adjustments initialized.");
+        Options options = client.options;
+        try {
+            if (FeatLunerConfig.disableViewBobbing) {
+                options.bobView().set(false);
+            }
+            if (FeatLunerConfig.disableAmbientOcclusion) {
+                options.ambientOcclusion().set(false);
+            }
+            if (FeatLunerConfig.biomeBlendRadius >= 0) {
+                options.biomeBlendRadius().set(FeatLunerConfig.biomeBlendRadius);
+            }
+            System.out.println("[FeatLuner] Configured settings applied.");
+        } catch (RuntimeException exception) {
+            System.err.println("[FeatLuner] A setting could not be applied: "
+                    + exception.getMessage());
+        }
     }
 }
