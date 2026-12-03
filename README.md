@@ -1,26 +1,72 @@
-FeatLuner
-FeatLuner is a Minecraft performance-focused mod designed to increase FPS and reduce lag for a smoother gaming experience.
+# FeatLuner 🚀
 
-🚀 Features
-Performance Optimization: Significantly boosts FPS by optimizing game rendering.
+**A lightweight Minecraft performance mod built for a smoother gaming experience.**
 
-Lag Reduction: Minimizes stuttering and lag spikes for a better gameplay experience.
+FeatLuner is a Fabric client-side mod focused on configurable performance settings, simplicity, and keeping your Minecraft experience lightweight.
 
-Lightweight: Built to be efficient without bloating your game.
+## ✨ Features
 
-📥 Installation
-Ensure you have the required mod loader (e.g., Fabric or Forge) installed.
+- **Configurable Settings** — Customize supported performance options.
+- **View Bobbing Control** — Disable view bobbing.
+- **Ambient Occlusion Control** — Toggle ambient occlusion.
+- **Biome Blend Control** — Configure biome blending.
+- **Lightweight** — Simple configuration without unnecessary features.
 
-Download the latest .jar file from the [https://github.com/why123speefd-star/FeatLuner/releases].
+## 📥 Installation
 
-Place the downloaded file into your .minecraft/mods folder.
+**Requirements**
+- Minecraft Java Edition `1.21.11`
+- Fabric Loader `0.19.3` or newer
+- Java 21 or newer
+- Fabric API
 
-Launch the game and enjoy!
+**Steps**
+1. Install Fabric for Minecraft 1.21.11.
+2. Download the latest FeatLuner release.
+3. Place the `.jar` file inside your `.minecraft/mods` folder.
+4. Launch Minecraft using your Fabric profile.
 
-🐞 Support & Feedback
-Found a bug or have a suggestion? We’d love to hear from you!
+[**Download FeatLuner Releases**](https://github.com/maher1rr/FeatLuner/releases)
 
-Join our Discord: [https://discord.gg/hZqqwF3mUN]
+## ⚙️ Configuration
 
-📝 License
-This project is open-source. Feel free to contribute or report issues.
+FeatLuner creates a configuration file:
+
+`config/featluner.properties`
+
+You can customize supported settings there.
+
+## 🐞 Support & Feedback
+
+Found a bug or have an idea?
+
+- [Report an issue](https://github.com/maher1rr/FeatLuner/issues)
+- [Join our Discord](https://discord.gg/kBTgy5dpTF)
+
+## 🛠️ Development
+
+Built with:
+- Java 21
+- Fabric Loader
+- Fabric API
+- Gradle
+
+Build from source:
+
+```bash
+./gradlew build
+```
+
+On Windows:
+
+```powershell
+.\gradlew.bat build
+```
+
+## 📜 License
+
+FeatLuner is licensed under **CC0-1.0**.
+
+---
+
+**Made by [maher1rr](https://github.com/maher1rr)** :3
